@@ -38,4 +38,4 @@
 
 ## 4. Próximos Pasos / Operación en Antigravity Cloud Environment
 1. Para continuar el desarrollo desde la nube (`https://antigravity.google`), crear proyecto en **Remote Conversations / Cloud Workspace** vinculando `brau450unab/cordano-pms-oficial`.
-2. Iniciar la sesión en la nube referenciando `@AGENTS.md @CONTEXT.md @HANDOFF.md @VERSION_CANONICA_v2.0.md` para cargar de inmediato todo el contexto consolidado de la versión publicada.
+2. Iniciar la sesión en la nube referenciando `@AGENTS.md @ANTECEDENTES_ENTORNO_REMOTO.md @HANDOFF.md @VERSION_CANONICA_v2.0.md` para cargar de inmediato todo el contexto consolidado de `1 PRINCIPAL V4` y `6 DOCUMENTACION`.
